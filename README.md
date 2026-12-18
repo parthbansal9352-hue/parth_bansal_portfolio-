@@ -45,7 +45,7 @@ I'm continuously learning new technologies and building projects to improve my d
 
 - **Portfolio:** https://parth-bansal-portfolio.vercel.app/
 - **GitHub:** https://github.com/parthbansal9352-hue
-- **LinkedIn:** https://www.linkedin.com/in/parth-bansal-a0b7703a1
+- **LinkedIn:** https://www.linkedin.com/in/parth-bansal-969862456?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 ---
 
